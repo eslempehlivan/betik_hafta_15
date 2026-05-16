@@ -1,0 +1,31 @@
+import random
+mahkumlar=[]
+serbest_kalanlar=[]
+infaz_edilen=""
+
+for i in range(6):
+    sec=input('okunan mahkum ismini yaz')
+    mahkumlar.append(sec)
+    print('secilen mahkum {} sahneye çıkartıldı.'.format(sec))
+
+print('ss subayı silahı cıkarıp rus ruleti için hazır hale getirdi')
+silah_patladı=0
+sayac=1
+r=random.randint(1,6)
+while silah_patladı == False:
+    # r = random.randint(1, 6)     * eğer burada olursa her mahkum için rus ruleti*
+    if r==sayac:
+        print("booom ........ {}. mahkum öldü .diğerleri kurtuldu".format(sayac))
+        silah_patladı=True
+        print('olen= {}'.format(mahkumlar[sayac-1]))
+        infaz_edilen= mahkumlar[sayac - 1]
+    else:
+        print("Tık      {}. mahkum kurtuldu {}.sıradakine geçildi".format(sayac,sayac+1))
+        print('kurtulan isim = {}'.format(mahkumlar[sayac - 1]))
+        serbest_kalanlar.append(mahkumlar[sayac - 1])
+        sayac=sayac + 1
+
+
+*ekle serbest kalanlarda eksik yazıyor düzelt*
+
+
